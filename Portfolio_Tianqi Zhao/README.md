@@ -10,7 +10,7 @@ jupyter notebook MDS_8_Prescriptive_Analytics.ipynb
 ```
 Then run all the cells with the command Restart & Run All.
 
-## Hand in
+## File Structure
 
 ```
 Portfolio_Tianqi Zhao/
